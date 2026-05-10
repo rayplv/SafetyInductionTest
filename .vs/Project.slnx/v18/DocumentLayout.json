@@ -1,0 +1,346 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Project\\SafetyInduction\\Migrations\\20260508031705_UpdateAttemptDate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SafetyInduction\\Migrations\\20260508031705_UpdateAttemptDate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68879273-311E-CD34-7576-F5F03D4B43DC}|SafetyInduction\\SafetyInduction.csproj|d:\\project\\safetyinduction\\controllers\\participantscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68879273-311E-CD34-7576-F5F03D4B43DC}|SafetyInduction\\SafetyInduction.csproj|solutionrelative:safetyinduction\\controllers\\participantscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68879273-311E-CD34-7576-F5F03D4B43DC}|SafetyInduction\\SafetyInduction.csproj|d:\\project\\safetyinduction\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68879273-311E-CD34-7576-F5F03D4B43DC}|SafetyInduction\\SafetyInduction.csproj|solutionrelative:safetyinduction\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68879273-311E-CD34-7576-F5F03D4B43DC}|SafetyInduction\\SafetyInduction.csproj|d:\\project\\safetyinduction\\models\\quizattempt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68879273-311E-CD34-7576-F5F03D4B43DC}|SafetyInduction\\SafetyInduction.csproj|solutionrelative:safetyinduction\\models\\quizattempt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68879273-311E-CD34-7576-F5F03D4B43DC}|SafetyInduction\\SafetyInduction.csproj|d:\\project\\safetyinduction\\controllers\\quizzescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68879273-311E-CD34-7576-F5F03D4B43DC}|SafetyInduction\\SafetyInduction.csproj|solutionrelative:safetyinduction\\controllers\\quizzescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68879273-311E-CD34-7576-F5F03D4B43DC}|SafetyInduction\\SafetyInduction.csproj|d:\\project\\safetyinduction\\controllers\\materialscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68879273-311E-CD34-7576-F5F03D4B43DC}|SafetyInduction\\SafetyInduction.csproj|solutionrelative:safetyinduction\\controllers\\materialscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68879273-311E-CD34-7576-F5F03D4B43DC}|SafetyInduction\\SafetyInduction.csproj|d:\\project\\safetyinduction\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68879273-311E-CD34-7576-F5F03D4B43DC}|SafetyInduction\\SafetyInduction.csproj|solutionrelative:safetyinduction\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68879273-311E-CD34-7576-F5F03D4B43DC}|SafetyInduction\\SafetyInduction.csproj|d:\\project\\safetyinduction\\models\\participant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68879273-311E-CD34-7576-F5F03D4B43DC}|SafetyInduction\\SafetyInduction.csproj|solutionrelative:safetyinduction\\models\\participant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68879273-311E-CD34-7576-F5F03D4B43DC}|SafetyInduction\\SafetyInduction.csproj|d:\\project\\safetyinduction\\models\\answeroption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68879273-311E-CD34-7576-F5F03D4B43DC}|SafetyInduction\\SafetyInduction.csproj|solutionrelative:safetyinduction\\models\\answeroption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68879273-311E-CD34-7576-F5F03D4B43DC}|SafetyInduction\\SafetyInduction.csproj|d:\\project\\safetyinduction\\models\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68879273-311E-CD34-7576-F5F03D4B43DC}|SafetyInduction\\SafetyInduction.csproj|solutionrelative:safetyinduction\\models\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68879273-311E-CD34-7576-F5F03D4B43DC}|SafetyInduction\\SafetyInduction.csproj|d:\\project\\safetyinduction\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68879273-311E-CD34-7576-F5F03D4B43DC}|SafetyInduction\\SafetyInduction.csproj|solutionrelative:safetyinduction\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68879273-311E-CD34-7576-F5F03D4B43DC}|SafetyInduction\\SafetyInduction.csproj|d:\\project\\safetyinduction\\models\\attemptanswer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68879273-311E-CD34-7576-F5F03D4B43DC}|SafetyInduction\\SafetyInduction.csproj|solutionrelative:safetyinduction\\models\\attemptanswer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68879273-311E-CD34-7576-F5F03D4B43DC}|SafetyInduction\\SafetyInduction.csproj|d:\\project\\safetyinduction\\models\\quizoption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68879273-311E-CD34-7576-F5F03D4B43DC}|SafetyInduction\\SafetyInduction.csproj|solutionrelative:safetyinduction\\models\\quizoption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68879273-311E-CD34-7576-F5F03D4B43DC}|SafetyInduction\\SafetyInduction.csproj|d:\\project\\safetyinduction\\models\\quizresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68879273-311E-CD34-7576-F5F03D4B43DC}|SafetyInduction\\SafetyInduction.csproj|solutionrelative:safetyinduction\\models\\quizresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68879273-311E-CD34-7576-F5F03D4B43DC}|SafetyInduction\\SafetyInduction.csproj|d:\\project\\safetyinduction\\models\\quizquestion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68879273-311E-CD34-7576-F5F03D4B43DC}|SafetyInduction\\SafetyInduction.csproj|solutionrelative:safetyinduction\\models\\quizquestion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68879273-311E-CD34-7576-F5F03D4B43DC}|SafetyInduction\\SafetyInduction.csproj|d:\\project\\safetyinduction\\models\\material.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68879273-311E-CD34-7576-F5F03D4B43DC}|SafetyInduction\\SafetyInduction.csproj|solutionrelative:safetyinduction\\models\\material.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68879273-311E-CD34-7576-F5F03D4B43DC}|SafetyInduction\\SafetyInduction.csproj|d:\\project\\safetyinduction\\models\\materialprogress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68879273-311E-CD34-7576-F5F03D4B43DC}|SafetyInduction\\SafetyInduction.csproj|solutionrelative:safetyinduction\\models\\materialprogress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68879273-311E-CD34-7576-F5F03D4B43DC}|SafetyInduction\\SafetyInduction.csproj|d:\\project\\safetyinduction\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{68879273-311E-CD34-7576-F5F03D4B43DC}|SafetyInduction\\SafetyInduction.csproj|solutionrelative:safetyinduction\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68879273-311E-CD34-7576-F5F03D4B43DC}|SafetyInduction\\SafetyInduction.csproj|d:\\project\\safetyinduction\\models\\question.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68879273-311E-CD34-7576-F5F03D4B43DC}|SafetyInduction\\SafetyInduction.csproj|solutionrelative:safetyinduction\\models\\question.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68879273-311E-CD34-7576-F5F03D4B43DC}|SafetyInduction\\SafetyInduction.csproj|d:\\project\\safetyinduction\\migrations\\20260504071836_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68879273-311E-CD34-7576-F5F03D4B43DC}|SafetyInduction\\SafetyInduction.csproj|solutionrelative:safetyinduction\\migrations\\20260504071836_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20260508031705_UpdateAttemptDate.cs",
+              "DocumentMoniker": "D:\\Project\\SafetyInduction\\Migrations\\20260508031705_UpdateAttemptDate.cs",
+              "RelativeDocumentMoniker": "SafetyInduction\\Migrations\\20260508031705_UpdateAttemptDate.cs",
+              "ToolTip": "D:\\Project\\SafetyInduction\\Migrations\\20260508031705_UpdateAttemptDate.cs",
+              "RelativeToolTip": "SafetyInduction\\Migrations\\20260508031705_UpdateAttemptDate.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T03:17:05.215Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "D:\\Project\\SafetyInduction\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "SafetyInduction\\Controllers\\AdminController.cs",
+              "ToolTip": "D:\\Project\\SafetyInduction\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "SafetyInduction\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAEwC0AAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T03:18:12.693Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "20260504071836_InitialCreate.cs",
+              "DocumentMoniker": "D:\\Project\\SafetyInduction\\Migrations\\20260504071836_InitialCreate.cs",
+              "RelativeDocumentMoniker": "SafetyInduction\\Migrations\\20260504071836_InitialCreate.cs",
+              "ToolTip": "D:\\Project\\SafetyInduction\\Migrations\\20260504071836_InitialCreate.cs",
+              "RelativeToolTip": "SafetyInduction\\Migrations\\20260504071836_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T07:18:36.322Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "QuizOption.cs",
+              "DocumentMoniker": "D:\\Project\\SafetyInduction\\Models\\QuizOption.cs",
+              "RelativeDocumentMoniker": "SafetyInduction\\Models\\QuizOption.cs",
+              "ToolTip": "D:\\Project\\SafetyInduction\\Models\\QuizOption.cs",
+              "RelativeToolTip": "SafetyInduction\\Models\\QuizOption.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-02T09:07:00.992Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AnswerOption.cs",
+              "DocumentMoniker": "D:\\Project\\SafetyInduction\\Models\\AnswerOption.cs",
+              "RelativeDocumentMoniker": "SafetyInduction\\Models\\AnswerOption.cs",
+              "ToolTip": "D:\\Project\\SafetyInduction\\Models\\AnswerOption.cs",
+              "RelativeToolTip": "SafetyInduction\\Models\\AnswerOption.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T07:21:31.842Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "QuizAttempt.cs",
+              "DocumentMoniker": "D:\\Project\\SafetyInduction\\Models\\QuizAttempt.cs",
+              "RelativeDocumentMoniker": "SafetyInduction\\Models\\QuizAttempt.cs",
+              "ToolTip": "D:\\Project\\SafetyInduction\\Models\\QuizAttempt.cs",
+              "RelativeToolTip": "SafetyInduction\\Models\\QuizAttempt.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAawBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T07:22:13.691Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AttemptAnswer.cs",
+              "DocumentMoniker": "D:\\Project\\SafetyInduction\\Models\\AttemptAnswer.cs",
+              "RelativeDocumentMoniker": "SafetyInduction\\Models\\AttemptAnswer.cs",
+              "ToolTip": "D:\\Project\\SafetyInduction\\Models\\AttemptAnswer.cs",
+              "RelativeToolTip": "SafetyInduction\\Models\\AttemptAnswer.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T07:22:53.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\Project\\SafetyInduction\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "SafetyInduction\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\Project\\SafetyInduction\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "SafetyInduction\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T07:26:33.16Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "QuizzesController.cs",
+              "DocumentMoniker": "D:\\Project\\SafetyInduction\\Controllers\\QuizzesController.cs",
+              "RelativeDocumentMoniker": "SafetyInduction\\Controllers\\QuizzesController.cs",
+              "ToolTip": "D:\\Project\\SafetyInduction\\Controllers\\QuizzesController.cs",
+              "RelativeToolTip": "SafetyInduction\\Controllers\\QuizzesController.cs",
+              "ViewState": "AgIAAOUAAAAAAAAAAAAkwP8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-02T09:24:31.57Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ParticipantsController.cs",
+              "DocumentMoniker": "D:\\Project\\SafetyInduction\\Controllers\\ParticipantsController.cs",
+              "RelativeDocumentMoniker": "SafetyInduction\\Controllers\\ParticipantsController.cs",
+              "ToolTip": "D:\\Project\\SafetyInduction\\Controllers\\ParticipantsController.cs",
+              "RelativeToolTip": "SafetyInduction\\Controllers\\ParticipantsController.cs",
+              "ViewState": "AgIAAMYAAAAAAAAAAAAswNUAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-02T06:53:53.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Admin.cs",
+              "DocumentMoniker": "D:\\Project\\SafetyInduction\\Models\\Admin.cs",
+              "RelativeDocumentMoniker": "SafetyInduction\\Models\\Admin.cs",
+              "ToolTip": "D:\\Project\\SafetyInduction\\Models\\Admin.cs",
+              "RelativeToolTip": "SafetyInduction\\Models\\Admin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T07:12:54.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Project\\SafetyInduction\\Program.cs",
+              "RelativeDocumentMoniker": "SafetyInduction\\Program.cs",
+              "ToolTip": "D:\\Project\\SafetyInduction\\Program.cs",
+              "RelativeToolTip": "SafetyInduction\\Program.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T07:30:56.411Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "QuizResult.cs",
+              "DocumentMoniker": "D:\\Project\\SafetyInduction\\Models\\QuizResult.cs",
+              "RelativeDocumentMoniker": "SafetyInduction\\Models\\QuizResult.cs",
+              "ToolTip": "D:\\Project\\SafetyInduction\\Models\\QuizResult.cs",
+              "RelativeToolTip": "SafetyInduction\\Models\\QuizResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-02T09:07:36.115Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "QuizQuestion.cs",
+              "DocumentMoniker": "D:\\Project\\SafetyInduction\\Models\\QuizQuestion.cs",
+              "RelativeDocumentMoniker": "SafetyInduction\\Models\\QuizQuestion.cs",
+              "ToolTip": "D:\\Project\\SafetyInduction\\Models\\QuizQuestion.cs",
+              "RelativeToolTip": "SafetyInduction\\Models\\QuizQuestion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-02T09:04:22.528Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MaterialsController.cs",
+              "DocumentMoniker": "D:\\Project\\SafetyInduction\\Controllers\\MaterialsController.cs",
+              "RelativeDocumentMoniker": "SafetyInduction\\Controllers\\MaterialsController.cs",
+              "ToolTip": "D:\\Project\\SafetyInduction\\Controllers\\MaterialsController.cs",
+              "RelativeToolTip": "SafetyInduction\\Controllers\\MaterialsController.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAgwEwAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T07:48:20.44Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MaterialProgress.cs",
+              "DocumentMoniker": "D:\\Project\\SafetyInduction\\Models\\MaterialProgress.cs",
+              "RelativeDocumentMoniker": "SafetyInduction\\Models\\MaterialProgress.cs",
+              "ToolTip": "D:\\Project\\SafetyInduction\\Models\\MaterialProgress.cs",
+              "RelativeToolTip": "SafetyInduction\\Models\\MaterialProgress.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-02T06:45:09.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Project\\SafetyInduction\\appsettings.json",
+              "RelativeDocumentMoniker": "SafetyInduction\\appsettings.json",
+              "ToolTip": "D:\\Project\\SafetyInduction\\appsettings.json",
+              "RelativeToolTip": "SafetyInduction\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-27T04:19:37.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Participant.cs",
+              "DocumentMoniker": "D:\\Project\\SafetyInduction\\Models\\Participant.cs",
+              "RelativeDocumentMoniker": "SafetyInduction\\Models\\Participant.cs",
+              "ToolTip": "D:\\Project\\SafetyInduction\\Models\\Participant.cs",
+              "RelativeToolTip": "SafetyInduction\\Models\\Participant.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T07:14:13.592Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Material.cs",
+              "DocumentMoniker": "D:\\Project\\SafetyInduction\\Models\\Material.cs",
+              "RelativeDocumentMoniker": "SafetyInduction\\Models\\Material.cs",
+              "ToolTip": "D:\\Project\\SafetyInduction\\Models\\Material.cs",
+              "RelativeToolTip": "SafetyInduction\\Models\\Material.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T07:14:42.554Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Question.cs",
+              "DocumentMoniker": "D:\\Project\\SafetyInduction\\Models\\Question.cs",
+              "RelativeDocumentMoniker": "SafetyInduction\\Models\\Question.cs",
+              "ToolTip": "D:\\Project\\SafetyInduction\\Models\\Question.cs",
+              "RelativeToolTip": "SafetyInduction\\Models\\Question.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T07:20:59.044Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

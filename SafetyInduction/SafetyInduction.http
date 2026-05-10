@@ -1,0 +1,6 @@
+@SafetyInduction_HostAddress = http://localhost:5006
+
+GET {{SafetyInduction_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
